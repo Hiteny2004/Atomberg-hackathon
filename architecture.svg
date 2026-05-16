@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="540" viewBox="0 0 980 540">
+  <rect width="980" height="540" fill="#f5f7f8"/>
+  <style>
+    .box{fill:#fff;stroke:#d9e0e4;stroke-width:2;rx:8}
+    .dark{fill:#18262b}
+    .t{font:700 18px Arial;fill:#172126}
+    .s{font:14px Arial;fill:#657178}
+    .w{font:700 18px Arial;fill:#fff}
+    .line{stroke:#0b6b5b;stroke-width:3;fill:none;marker-end:url(#arrow)}
+  </style>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#0b6b5b"/>
+    </marker>
+  </defs>
+  <rect class="dark" x="360" y="42" width="260" height="74" rx="8"/>
+  <text class="w" x="392" y="78">AtomQuest Goal Portal</text>
+  <text class="s" x="410" y="100" fill="#c9d6da">Static browser demo</text>
+
+  <rect class="box" x="70" y="180" width="210" height="92"/>
+  <text class="t" x="114" y="218">Employee</text>
+  <text class="s" x="94" y="244">Goals and actuals</text>
+
+  <rect class="box" x="385" y="180" width="210" height="92"/>
+  <text class="t" x="430" y="218">Manager</text>
+  <text class="s" x="408" y="244">Approvals and check-ins</text>
+
+  <rect class="box" x="700" y="180" width="210" height="92"/>
+  <text class="t" x="744" y="218">Admin / HR</text>
+  <text class="s" x="730" y="244">Cycles, audit, unlocks</text>
+
+  <rect class="box" x="220" y="368" width="230" height="92"/>
+  <text class="t" x="270" y="406">localStorage</text>
+  <text class="s" x="250" y="432">Demo data persistence</text>
+
+  <rect class="box" x="530" y="368" width="230" height="92"/>
+  <text class="t" x="582" y="406">CSV Export</text>
+  <text class="s" x="560" y="432">Achievement report</text>
+
+  <path class="line" d="M175 180 C220 112 316 92 360 80"/>
+  <path class="line" d="M490 180 L490 118"/>
+  <path class="line" d="M805 180 C760 112 664 92 620 80"/>
+  <path class="line" d="M430 272 L350 368"/>
+  <path class="line" d="M550 272 L625 368"/>
+</svg>

@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AtomQuest Goal Portal</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <span class="brand-mark">AQ</span>
+          <div>
+            <strong>AtomQuest</strong>
+            <small>Goal Portal</small>
+          </div>
+        </div>
+        <label class="field compact">
+          <span>Active role</span>
+          <select id="roleSelect"></select>
+        </label>
+        <nav class="nav" id="nav"></nav>
+        <button class="ghost danger" id="resetDemo">Reset demo data</button>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow" id="roleEyebrow"></p>
+            <h1 id="pageTitle">Dashboard</h1>
+          </div>
+          <div class="top-actions">
+            <button id="exportCsv">Export achievement CSV</button>
+            <button id="seedJourney">Demo journey</button>
+          </div>
+        </header>
+
+        <section id="alertHost" class="alerts"></section>
+        <section id="view" class="view"></section>
+      </main>
+    </div>
+
+    <template id="goalEditorTemplate">
+      <form class="goal-editor" id="goalForm">
+        <div class="grid two">
+          <label class="field">
+            <span>Thrust area</span>
+            <select name="thrustArea" required>
+              <option>Revenue Growth</option>
+              <option>Customer Experience</option>
+              <option>Operational Excellence</option>
+              <option>People Development</option>
+              <option>Safety and Compliance</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>UoM type</span>
+            <select name="uom" required>
+              <option value="min">Min - higher is better</option>
+              <option value="max">Max - lower is better</option>
+              <option value="timeline">Timeline</option>
+              <option value="zero">Zero based</option>
+            </select>
+          </label>
+        </div>
+        <label class="field">
+          <span>Goal title</span>
+          <input name="title" required maxlength="90" />
+        </label>
+        <label class="field">
+          <span>Description</span>
+          <textarea name="description" required rows="3"></textarea>
+        </label>
+        <div class="grid three">
+          <label class="field">
+            <span>Target</span>
+            <input name="target" required />
+          </label>
+          <label class="field">
+            <span>Weightage %</span>
+            <input name="weightage" type="number" min="10" max="100" required />
+          </label>
+          <label class="field">
+            <span>Owner</span>
+            <select name="employeeId" required></select>
+          </label>
+        </div>
+        <div class="form-actions">
+          <button type="submit">Save goal</button>
+          <button type="button" class="ghost" data-cancel>Cancel</button>
+        </div>
+      </form>
+    </template>
+
+    <script src="app.js"></script>
+  </body>
+</html>
